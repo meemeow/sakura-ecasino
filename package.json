@@ -22,18 +22,18 @@
     "ci:format": "prettier --check --experimental-cli src/ e2e/"
   },
   "dependencies": {
-    "@fontsource/fira-sans-extra-condensed": "^5.3.0",
-    "@fontsource/montserrat": "^5.3.0",
-    "@fontsource/noto-sans": "^5.3.0",
-    "@fontsource/oswald": "^5.3.0",
-    "@fontsource/roboto": "^5.3.0",
+    "@fontsource/fira-sans-extra-condensed": "^5.3.1",
+    "@fontsource/montserrat": "^5.3.1",
+    "@fontsource/noto-sans": "^5.3.1",
+    "@fontsource/oswald": "^5.3.1",
+    "@fontsource/roboto": "^5.3.1",
     "@primeuix/themes": "^2.0.3",
     "firebase": "^12.19.0",
-    "pinia": "^4.0.3",
-    "primeicons": "^8.0.2",
+    "pinia": "^4.1.0",
+    "primeicons": "^8.1.0",
     "primevue": "^4.5.5",
-    "vue": "^3.5.42",
-    "vue-router": "^5.3.1",
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.1",
     "vuefire": "^3.2.3"
   },
   "devDependencies": {
